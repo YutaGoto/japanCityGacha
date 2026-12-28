@@ -33,7 +33,7 @@
     "eslint": "^10.17.0",
     "eslint-plugin-command": "^4.0.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "eslint-plugin-react-refresh": "^0.5.7",
+    "eslint-plugin-react-refresh": "^0.5.8",
     "gestalt": "^177.0.12",
     "globals": "^17.13.0",
     "knip": "^6.4.1",
